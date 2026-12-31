@@ -1,0 +1,46 @@
+{
+  "name": "Hriangnun Bible",
+  "short_name": "Hriangnun Bible",
+  "description": "Hriangnun Bible - Bung 30, 749 chang",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "portrait",
+  "lang": "lus",
+  "dir": "ltr",
+  "background_color": "#1b5e20",
+  "theme_color": "#1b5e20",
+  "categories": ["books", "books & reference"],
+  "shortcuts": [
+    {
+      "name": "Bung 1",
+      "short_name": "Bung 1",
+      "url": "./?chapter=1"
+    }
+  ],
+  "share_target": {
+    "action": "./share",
+    "method": "GET",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}
+"icons": [
+  {
+    "src": "./icon-192.png",
+    "sizes": "192x192",
+    "type": "image/png",
+    "purpose": "any"
+  },
+  {
+    "src": "./icon-512.png",
+    "sizes": "512x512",
+    "type": "image/png",
+    "purpose": "any"
+  }
+]
+
